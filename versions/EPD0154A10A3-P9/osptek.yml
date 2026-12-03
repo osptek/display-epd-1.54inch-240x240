@@ -1,0 +1,10 @@
+id: EPD0154A10A3-P9
+category: displays
+size: "1.54"
+panel: epd
+resolution: 240x240
+interface: [spi]
+driver: null
+touch: null
+outline: 32.2 x 43.5 x 1.73 mm
+active_area: 27 x 27 mm

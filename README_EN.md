@@ -53,7 +53,11 @@ Repo id: `display-epd-1.54inch-240x240`
       <br>
       <sub>IST7513 · SPI · Touch — · <a href="./versions/EPD0154A10A3/">Full docs →</a></sub>
     </td>
-    <td></td>
+    <td align="center" width="50%">
+      <b>EPD0154A10A3-P9</b>
+      <br>
+      <sub>— · SPI · Touch — · <a href="./versions/EPD0154A10A3-P9/">Full docs →</a></sub>
+    </td>
   </tr>
 </table>
 
@@ -62,6 +66,7 @@ Repo id: `display-epd-1.54inch-240x240`
 | Version | Driver IC | Touch IC | Interface | |
 | :--- | :--- | :--- | :--- | :--- |
 | EPD0154A10A3 | IST7513 | — | SPI | [Full docs](./versions/EPD0154A10A3/) |
+| EPD0154A10A3-P9 | — | — | SPI | [Full docs](./versions/EPD0154A10A3-P9/) |
 
 </sub>
 
