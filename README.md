@@ -54,6 +54,8 @@
       <sub>IST7513 · SPI · 触摸 — · <a href="./versions/EPD0154A10A3/">完整资料 →</a></sub>
     </td>
     <td align="center" width="50%">
+      <a href="./versions/EPD0154A10A3-P9/"><img alt="EPD0154A10A3-P9" src="./versions/EPD0154A10A3-P9/images/%E6%9C%AA%E6%A0%87%E9%A2%98-1-%E6%81%A2%E5%A4%8D%E7%9A%84.png" width="400" /></a>
+      <br>
       <b>EPD0154A10A3-P9</b>
       <br>
       <sub>— · SPI · 触摸 — · <a href="./versions/EPD0154A10A3-P9/">完整资料 →</a></sub>

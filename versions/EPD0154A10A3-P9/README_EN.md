@@ -10,6 +10,8 @@
   <img alt="Interface: SPI" src="https://img.shields.io/badge/Interface-SPI-27AE60?style=flat-square" />
 </p>
 
+<p align="center"><img alt="OSPTEK 1.54&quot; 240×240 EPD module product image" src="./images/%E6%9C%AA%E6%A0%87%E9%A2%98-1-%E6%81%A2%E5%A4%8D%E7%9A%84.png" width="640" /></p>
+
 ## Contents
 
 - [Specifications](#specifications)
