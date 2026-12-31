@@ -43,6 +43,7 @@
 | ---- | ---- |
 | Datasheet | [`EPD0154A10A3-P9.pdf`](./datasheets/EPD0154A10A3-P9.pdf) |
 | CAD file | [`EPD0154A10A3-P9.dwg`](./cad/EPD0154A10A3-P9.dwg) |
+| Adapter materials | [`SCH_1.54寸墨水屏兼容模组底板_V1.0.pdf`](./adapter/SCH_1.54%E5%AF%B8%E5%A2%A8%E6%B0%B4%E5%B1%8F%E5%85%BC%E5%AE%B9%E6%A8%A1%E7%BB%84%E5%BA%95%E6%9D%BF_V1.0.pdf) |
 
 ## Repository layout
 
@@ -55,7 +56,8 @@ display-epd-1.54inch-240x240/ # repo root (nav: ../../README_EN.md; sample proje
         ├── osptek.yml
         ├── images/
         ├── datasheets/       # product datasheet + driver/touch IC datasheets
-        └── cad/              # outline/cover CAD
+        ├── cad/              # outline/cover CAD
+        └── adapter/          # adapter board materials + photos
 ```
 
 ## Buy

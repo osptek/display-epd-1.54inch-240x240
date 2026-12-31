@@ -43,6 +43,7 @@
 | ---- | ---- |
 | 规格文档 | [`EPD0154A10A3-P9.pdf`](./datasheets/EPD0154A10A3-P9.pdf) |
 | CAD 图纸 | [`EPD0154A10A3-P9.dwg`](./cad/EPD0154A10A3-P9.dwg) |
+| 转接板资料 | [`SCH_1.54寸墨水屏兼容模组底板_V1.0.pdf`](./adapter/SCH_1.54%E5%AF%B8%E5%A2%A8%E6%B0%B4%E5%B1%8F%E5%85%BC%E5%AE%B9%E6%A8%A1%E7%BB%84%E5%BA%95%E6%9D%BF_V1.0.pdf) |
 
 ## 仓库结构
 
@@ -55,7 +56,8 @@ display-epd-1.54inch-240x240/ # 仓库根（导航见 ../../README.md，示例�
         ├── osptek.yml
         ├── images/
         ├── datasheets/       # 产品规格书 + 驱动/触摸 IC 数据手册
-        └── cad/              # 外形/盖板 CAD
+        ├── cad/              # 外形/盖板 CAD
+        └── adapter/          # 转接板资料 + 转接板图片
 ```
 
 ## 购买链接
